@@ -29,6 +29,10 @@ Projets notables:
  * France Connect
     * http://www.silicon.fr/france-connect-acces-universel-administrations-99827.html
     * http://www.europe1.fr/high-tech/le-portail-de-simplification-de-l-administration-se-devoile-2415131
+  * Vitam
+    * http://www.archivesdefrance.culture.gouv.fr/gerer/archives-electroniques/plates-formes/
+    * http://www.archivesdefrance.culture.gouv.fr/static/7925
+    * http://www.nextinpact.com/news/93376-avec-vitam-l-administration-choisit-l-open-source-pour-l-archivage-ses-donnees.htm
 * Startups d'Etat
   * https://mps.apientreprise.fr/
 
