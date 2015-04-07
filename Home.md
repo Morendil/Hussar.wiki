@@ -24,6 +24,9 @@ Projets notables:
 * Réussites
   * 
 * En cours, en démarrage
+ * France Connect
+    * http://www.silicon.fr/france-connect-acces-universel-administrations-99827.html
+    * http://www.europe1.fr/high-tech/le-portail-de-simplification-de-l-administration-se-devoile-2415131
 
 (Garder à l'esprit cet échange: Etienne: "Depuis des années je n'ai travaillé que sur des projets qui ont réussi..." Raphaël: "...et moi sur des projets qui ont échoué." E: "Le plus inquiétant c'est que dans plusieurs cas on était sur le même projet.")
 
