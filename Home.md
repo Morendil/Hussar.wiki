@@ -1,1 +1,23 @@
-Welcome to the Hussar wiki!
+Sources d'idées et d'inspiration:
+* Pierre Pezziardi
+  * http://www.fondapol.org/etude/internet/pour-la-croissance-la-debureaucratisation-par-la-confiance/
+  * http://pezziardi.net/2014/07/13/le-cote-sombre-des-professions/ (à rapprocher de Abbott)
+
+Organisations:
+* SGMAP
+  * http://www.faire-simple.gouv.fr/quelles-sont-les-demarches-administratives-qui-vous-irritent-le-plus
+  * DISIC
+    * http://www.modernisation.gouv.fr/le-sgmap/organisation/la-disic
+    * https://references.modernisation.gouv.fr/sites/default/files/Pr%C3%A9sentation%20G%C3%A9n%C3%A9rale%20Strat%C3%A9gie%20Plateform.pdf
+    * http://www.modernisation.gouv.fr/sites/default/files/fichiers-attaches/contrats_progres_ministeriels_2013-2015_0.pdf
+    * http://www.cio-online.com/actualites/lire-jacques-marzin-disic-%C2%A0-%C2%A0nous-voulons-mettre-en-place-l-etat-plateforme-un-socle-de-partage-interministeriel%C2%A0-7068-page-2.html
+    * http://www.acteurspublics.com/2014/10/17/jacques-marzin-il-existe-une-dette-technique-de-l-etat
+
+Projets notables:
+* Echecs
+  * http://www.cio-online.com/actualites/lire-l-operateur-national-de-paye-et-le-sirh-d-etat-partent-aux-oubliettes-5686.html
+* Réussites
+  * 
+* En cours, en démarrage
+
+(Garder à l'esprit cet échange: Etienne: "Depuis des années je n'ai travaillé que sur des projets qui ont réussi..." Raphaël: "...et moi sur des projets qui ont échoué." E: "Le plus inquiétant c'est que dans plusieurs cas on était sur le même projet.")
