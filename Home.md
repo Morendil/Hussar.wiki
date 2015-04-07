@@ -1,5 +1,7 @@
 Sources d'idées et d'inspiration:
 * Pierre Pezziardi
+  * http://pezziardi.net/2013/04/05/pour-un-grand-incubateur-de-classe-mondiale-au-service-de-letat/
+  * http://pezziardi.net/2014/09/25/startup-detat-mefiez-vous-des-contrefacons/
   * http://www.fondapol.org/etude/internet/pour-la-croissance-la-debureaucratisation-par-la-confiance/
   * http://pezziardi.net/2014/07/13/le-cote-sombre-des-professions/ (à rapprocher de Abbott)
 * Nicolas Colin:
@@ -27,6 +29,8 @@ Projets notables:
  * France Connect
     * http://www.silicon.fr/france-connect-acces-universel-administrations-99827.html
     * http://www.europe1.fr/high-tech/le-portail-de-simplification-de-l-administration-se-devoile-2415131
+* Startups d'Etat
+  * https://mps.apientreprise.fr/
 
 (Garder à l'esprit cet échange: Etienne: "Depuis des années je n'ai travaillé que sur des projets qui ont réussi..." Raphaël: "...et moi sur des projets qui ont échoué." E: "Le plus inquiétant c'est que dans plusieurs cas on était sur le même projet.")
 
