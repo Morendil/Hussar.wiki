@@ -6,6 +6,7 @@ Sources d'idées et d'inspiration:
 Organisations:
 * SGMAP
   * http://www.faire-simple.gouv.fr/quelles-sont-les-demarches-administratives-qui-vous-irritent-le-plus
+  * http://www.gouvernement.fr/sites/default/files/action/piece-jointe/2014/09/dp_-_transformation_numerique_-_version_web.pdf
   * DISIC
     * http://www.modernisation.gouv.fr/le-sgmap/organisation/la-disic
     * https://references.modernisation.gouv.fr/sites/default/files/Pr%C3%A9sentation%20G%C3%A9n%C3%A9rale%20Strat%C3%A9gie%20Plateform.pdf
@@ -21,3 +22,8 @@ Projets notables:
 * En cours, en démarrage
 
 (Garder à l'esprit cet échange: Etienne: "Depuis des années je n'ai travaillé que sur des projets qui ont réussi..." Raphaël: "...et moi sur des projets qui ont échoué." E: "Le plus inquiétant c'est que dans plusieurs cas on était sur le même projet.")
+
+Lieux ouverts:
+* NUMA: https://www.numa.paris/
+* Superpublic: http://www.superpublic.fr/
+* Le Lab Pôle Emploi: http://www.pole-emploi.org/actualites/le-lab-accelerateur-de-solution-@/543/view-article-96648.html
