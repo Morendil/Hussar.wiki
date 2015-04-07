@@ -2,6 +2,10 @@ Sources d'idées et d'inspiration:
 * Pierre Pezziardi
   * http://www.fondapol.org/etude/internet/pour-la-croissance-la-debureaucratisation-par-la-confiance/
   * http://pezziardi.net/2014/07/13/le-cote-sombre-des-professions/ (à rapprocher de Abbott)
+* Nicolas Colin:
+  * https://medium.com/welcome-to-thefamily/les-cinq-%C3%A9tapes-du-d%C3%A9ni-a7a06072c9fc
+* Matti Schneider:
+  * http://mattischneider.fr/agile/Guide%20Board.pdf
 
 Organisations:
 * SGMAP
