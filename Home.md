@@ -34,3 +34,12 @@ Lieux ouverts:
 * NUMA: https://www.numa.paris/
 * Superpublic: http://www.superpublic.fr/
 * Le Lab Pôle Emploi: http://www.pole-emploi.org/actualites/le-lab-accelerateur-de-solution-@/543/view-article-96648.html
+
+Ailleurs
+* UK: GDS; e.g. https://www.gov.uk/service-manual/agile
+* US
+  * https://www.whitehouse.gov/sites/default/files/omb/egov/digital-government/digital-government.html
+  * http://www.gao.gov/products/GAO-12-681
+
+Divers & disruption
+* http://www.lefigaro.fr/secteur/high-tech/2015/04/03/01007-20150403ARTFIG00190-un-developpeur-informatique-reinvente-la-lecture-du-code-civil.php
