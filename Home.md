@@ -52,6 +52,7 @@ Ailleurs
 Irritants, mesures de satisfaction
 * http://www.faire-simple.gouv.fr/
 * https://www.etalab.gouv.fr/lesgmapmetenlignelesdonneesdesenquetessurlaperceptiondesservicespublics
+* http://www.evaluationvigie.fr/
 
 Divers & disruption
 * http://www.lefigaro.fr/secteur/high-tech/2015/04/03/01007-20150403ARTFIG00190-un-developpeur-informatique-reinvente-la-lecture-du-code-civil.php
