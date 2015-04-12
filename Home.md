@@ -49,5 +49,9 @@ Ailleurs
   * https://www.whitehouse.gov/sites/default/files/omb/egov/digital-government/digital-government.html
   * http://www.gao.gov/products/GAO-12-681
 
+Irritants, mesures de satisfaction
+* http://www.faire-simple.gouv.fr/
+* https://www.etalab.gouv.fr/lesgmapmetenlignelesdonneesdesenquetessurlaperceptiondesservicespublics
+
 Divers & disruption
 * http://www.lefigaro.fr/secteur/high-tech/2015/04/03/01007-20150403ARTFIG00190-un-developpeur-informatique-reinvente-la-lecture-du-code-civil.php
