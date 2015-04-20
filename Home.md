@@ -19,6 +19,9 @@ Organisations:
     * http://www.modernisation.gouv.fr/sites/default/files/fichiers-attaches/contrats_progres_ministeriels_2013-2015_0.pdf
     * http://www.cio-online.com/actualites/lire-jacques-marzin-disic-%C2%A0-%C2%A0nous-voulons-mettre-en-place-l-etat-plateforme-un-socle-de-partage-interministeriel%C2%A0-7068-page-2.html
     * http://www.acteurspublics.com/2014/10/17/jacques-marzin-il-existe-une-dette-technique-de-l-etat
+  * [DILA](http://fr.wikipedia.org/wiki/Direction_de_l%27information_l%C3%A9gale_et_administrative)
+  * [UGAP](http://fr.wikipedia.org/wiki/Union_des_groupements_d%27achats_publics)
+  * [CGI](http://fr.wikipedia.org/wiki/Commissariat_g%C3%A9n%C3%A9ral_%C3%A0_l%27investissement)
 
 Projets notables:
 * Echecs
