@@ -22,6 +22,7 @@ Organisations:
   * [DILA](http://fr.wikipedia.org/wiki/Direction_de_l%27information_l%C3%A9gale_et_administrative)
   * [UGAP](http://fr.wikipedia.org/wiki/Union_des_groupements_d%27achats_publics)
   * [CGI](http://fr.wikipedia.org/wiki/Commissariat_g%C3%A9n%C3%A9ral_%C3%A0_l%27investissement)
+  * [ANSSI](http://fr.wikipedia.org/wiki/Agence_nationale_de_la_s%C3%A9curit%C3%A9_des_syst%C3%A8mes_d%27information)
 
 Projets notables:
 * Echecs
@@ -52,6 +53,7 @@ Lieux ouverts:
 
 Ailleurs
 * UK: GDS; e.g. https://www.gov.uk/service-manual/agile
+  * [Actes des Rencontres ROPSN](http://www.dila.premier-ministre.gouv.fr/doc/ropsn/actes1.pdf)
 * US
   * https://www.whitehouse.gov/sites/default/files/omb/egov/digital-government/digital-government.html
   * http://www.gao.gov/products/GAO-12-681
