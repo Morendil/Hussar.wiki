@@ -38,6 +38,9 @@ Projets notables:
     * http://www.nextinpact.com/news/93376-avec-vitam-l-administration-choisit-l-open-source-pour-l-archivage-ses-donnees.htm
 * Startups d'Etat
   * https://mps.apientreprise.fr/
+  * https://api-dev.apientreprise.fr/
+  * [Simulateur d'embauche / ex Fiche de paie simplifee ](http://paie.sgmap.fr/)
+  * [Mes Aides](https://mes-aides.gouv.fr/)
 
 (Garder à l'esprit cet échange: Etienne: "Depuis des années je n'ai travaillé que sur des projets qui ont réussi..." Raphaël: "...et moi sur des projets qui ont échoué." E: "Le plus inquiétant c'est que dans plusieurs cas on était sur le même projet.")
 
