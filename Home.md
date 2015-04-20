@@ -57,6 +57,10 @@ Ailleurs
 * US
   * https://www.whitehouse.gov/sites/default/files/omb/egov/digital-government/digital-government.html
   * http://www.gao.gov/products/GAO-12-681
+  * [Tribune de Beth Noveck](http://www.modernisation.gouv.fr/laction-publique-se-transforme/en-ouvrant-les-donnees-publiques/creer-une-culture-de-linnovation-au-sein-de-letat-par-beth-noveck)
+
+Infrastructures
+* [Le Cloud d'Etat](http://www.silicon.fr/cloud-etat-solution-hybride-public-prive-111087.html)
 
 Irritants, mesures de satisfaction
 * http://www.faire-simple.gouv.fr/
