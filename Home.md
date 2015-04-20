@@ -41,6 +41,7 @@ Projets notables:
   * https://api-dev.apientreprise.fr/
   * [Simulateur d'embauche / ex Fiche de paie simplifee ](http://paie.sgmap.fr/)
   * [Mes Aides](https://mes-aides.gouv.fr/)
+  * [LBF et LBB / Pole Emploi](http://pezziardi.net/2015/02/13/combo-double-startups-detat-a-pole-emploi/)
 
 (Garder à l'esprit cet échange: Etienne: "Depuis des années je n'ai travaillé que sur des projets qui ont réussi..." Raphaël: "...et moi sur des projets qui ont échoué." E: "Le plus inquiétant c'est que dans plusieurs cas on était sur le même projet.")
 
