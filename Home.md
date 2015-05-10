@@ -56,6 +56,8 @@ Lieux ouverts:
 Ailleurs
 * UK: GDS; e.g. https://www.gov.uk/service-manual/agile
   * [Actes des Rencontres ROPSN](http://www.dila.premier-ministre.gouv.fr/doc/ropsn/actes1.pdf)
+  * http://www.infoq.com/presentations/gov-uk-devops
+  * https://www.gov.uk/service-manual/digital-by-default
 * US
   * https://www.whitehouse.gov/sites/default/files/omb/egov/digital-government/digital-government.html
   * http://www.gao.gov/products/GAO-12-681
