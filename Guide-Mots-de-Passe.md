@@ -1,6 +1,8 @@
 # Le Guide DINSIC
 ## ...pour que les usagers ne détestent plus les mots de passe
 
+Le principal objectif est de concourir *véritablement* aux objectifs de sécurité, tout en favorisant le plus possible une "expérience utilisateur" plaisante et aidante.
+
 Ces "best practices" sont illustrées par du code fourni en exemple sur le dépôt Github de la DINSIC, couvrant le client et le serveur; sur le modèle de ce qui a été fait pour le RGAA et en s'inspirant par exemple de https://www.npmjs.com/package/react-ux-password-field
 
 Un label de confiance DINSIC pourrait également être un bon moyen d'encourager le respect de ces pratiques.
