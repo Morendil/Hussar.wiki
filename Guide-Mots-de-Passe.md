@@ -5,7 +5,7 @@ Le principal objectif est de concourir *véritablement* aux objectifs de sécuri
 
 Ces "best practices" sont illustrées par du code fourni en exemple sur le dépôt Github de la DINSIC, couvrant le client et le serveur; sur le modèle de ce qui a été fait pour le RGAA et en s'inspirant par exemple de https://www.npmjs.com/package/react-ux-password-field
 
-Un label de confiance DINSIC pourrait également être un bon moyen d'encourager le respect de ces pratiques.
+Un label de confiance DINSIC pourrait également être un bon moyen d'encourager la diffusion de ces pratiques.
 
 ### Quelles sont les menaces?
 - décodage des mots de passe après vol d'une base de données
