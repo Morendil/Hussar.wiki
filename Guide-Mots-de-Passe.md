@@ -1,4 +1,4 @@
-# Le Guide DINSIC
+# Le Guide DINSIC (brouillon non officiel)
 ## ...pour que les usagers ne détestent plus les mots de passe
 
 Le principal objectif est de concourir *véritablement* aux objectifs de sécurité, tout en favorisant le plus possible une "expérience utilisateur" plaisante et aidante.
