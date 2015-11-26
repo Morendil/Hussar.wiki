@@ -42,6 +42,7 @@ Un label de confiance DINSIC pourrait également être un bon moyen d'encourager
 - encourager l'utilisation de gestionnaires de mot de passe
  - NE PAS désactiver la fonction "coller"
  - NE PAS créer des claviers virtuels
+ - NE PAS créer des mécanismes non-standard tels que double mot de passe
 - décourager les attaques en ligne: avec une temporisation
  - NE PAS bloquer l'utilisateur après 3 (ou 5) tentatives
  - NE PAS distinguer "mauvais mot de passe" et "utilisateur inconnu"
