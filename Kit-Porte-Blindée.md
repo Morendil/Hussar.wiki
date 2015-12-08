@@ -11,3 +11,5 @@ Un formulaire court qui propose à l'issue de générer à partir de modèles (e
 ## Par qui
 
 - Laurent Voillot, RSSI SGMAP avec l'aval des FSSI des ministères associés au dispositif
+- Thomas Menant, juriste SGMAP
+- Laurent Bossavit, mission Incubateur
