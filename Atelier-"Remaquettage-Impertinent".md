@@ -45,5 +45,6 @@ En donnant de la visibilité et une dimension concrète à des principes d'ergon
 ## Quelques "clients" potentiels
 
 - Le site de la pré-plainte en ligne.
+- Le site de la BIEP
 - De nombreux sites administratifs avec une politique « pénible » en matière de mots de passe.
 - Liste à étendre grâce à une veille sur les réseaux sociaux et le Web…
