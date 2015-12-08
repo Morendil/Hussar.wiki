@@ -8,6 +8,8 @@ Sources d'idées et d'inspiration:
   * https://medium.com/welcome-to-thefamily/les-cinq-%C3%A9tapes-du-d%C3%A9ni-a7a06072c9fc
 * Matti Schneider:
   * http://mattischneider.fr/agile/Guide%20Board.pdf
+* Yves Caseau:
+  * http://organisationarchitecture.blogspot.fr/2015/11/innovation-et-entreprenariat.html
 * Autres
   * [Treat Data as Code](http://ben.balter.com/2013/09/16/treat-data-as-code/)
 
