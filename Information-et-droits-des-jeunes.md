@@ -7,13 +7,13 @@ Cette lecture se focalise sur les éléments de caractérisation du problème: e
 ### Information des Jeunes Rapport 1
 
 * Volet sociologique
-- passage à l'age adulte "réversible" et non plus linéaire (p23)
-- pression scolaire, défaut d'intégration sociale, discrimination éco
-- sorties sans qualification, échecs d'orientation
+  - passage à l'age adulte "réversible" et non plus linéaire (p23)
+  - pression scolaire, défaut d'intégration sociale, discrimination éco
+  - sorties sans qualification, échecs d'orientation
 
 * Accès à l'information
-- les lieux physiques sont loin et mal répartis sur le territoire (p41)
-- pour le virtuel il y en a trop et on a du mal à sélectionner
+  - les lieux physiques sont loin et mal répartis sur le territoire (p41)
+  - pour le virtuel il y en a trop et on a du mal à sélectionner
 
 ### Information des Jeunes Rapport 2
 
