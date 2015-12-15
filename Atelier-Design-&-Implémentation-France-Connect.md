@@ -11,7 +11,7 @@ France Connect s'apprête à sortir de la phase d'expérimentation; quelques fou
 - tout ou partie de l'équipe FC
 - Jerôme Desboeufs
 - Florian Delezenne
-- Axel Haustant (sous réserve confirmation)
+- Axel Haustant?
 - 
 
 # Quels sujets?
