@@ -12,7 +12,6 @@ France Connect s'apprête à sortir de la phase d'expérimentation; quelques fou
 - Jerôme Desboeufs
 - Florian Delezenne
 - Axel Haustant?
-- 
 
 # Quels sujets?
 
