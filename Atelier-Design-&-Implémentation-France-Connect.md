@@ -4,7 +4,8 @@ France Connect s'apprête à sortir de la phase d'expérimentation; quelques fou
 
 # Quand
 
-- fin janvier ou début février, à caler en fonction des congés et dispo: merci de renseigner le [Framadate](https://framadate.org/Fuqeh7L6FMLgVTg5Kp3dbvhY)
+- fin janvier ou début février, à caler en fonction des congés et dispo: merci de renseigner le [Framadate](
+https://framadate.org/Fuqeh7L6FMLgVTg5)
 
 # Qui?
 
