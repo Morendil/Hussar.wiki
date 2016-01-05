@@ -1,6 +1,16 @@
 # Bootcamp - Concept to Cab'
 
-Vous êtes agent public et "intrapreneur" dans l'âme - vous êtes le témoin régulier d'irritants pour les usagers ou les agents ? Vous avez une idée qui passe par le numérique pour le résoudre ? Rendez-vous au premier Bootcamp "Concept to cab" : en une journée, vous rencontrez des mentors expérimentés des Startups d'Etat, vous peaufinez votre pitch : valorisation du problème visé, public cible, partenaires, proposition de valeur unique, capacité à mettre en marché en moins de 6 mois... 
+Vous êtes agent public et "intrapreneur" dans l'âme - vous êtes le témoin régulier d'irritants pour les usagers ou les agents ? Vous avez une idée qui passe par le numérique pour le résoudre ? Rendez-vous au premier Bootcamp "Concept to cab".
+
+En une journée, vous rencontrez des mentors expérimentés des Startups d'Etat :
+- Philippe Vrignaud, créateur de Marchés Publics Simplifiés (MPS)
+- Eric Barthélémy, créateur de La Bonne Boîte
+- André Dorso, créateur de Le.Taxi
+- Christophe Bonraisin, créateur de La Bonne Formation
+- Hela Ghariani & Matti Schneider, créateurs de Mes-Aides.gouv.fr
+
+Vous peaufinez votre pitch : valorisation du problème visé, public cible, partenaires, proposition de valeur unique, capacité à mettre en marché en moins de 6 mois... 
+
 
 A l'issue, votre pitch, s'il fait partie des 3 lauréats, est présenté aux ministres soutiens de l'événement :
 - Axelle Lemaire (?)
@@ -28,3 +38,10 @@ Une journée conviviale pour s'entraîner et se rencontrer, culminant en une com
 Agents des administrations centrales ou des opérateurs... assumant leur âme d'intrapreneur!
 
 Inscription gratuite, capacité d'accueil limitée à 50 participants
+
+
+## Liste de diffusion:
+
+- incubateur (communication virale)
+- SG via Cab DINSIC
+- SG Ville de Paris (dir innovation)
