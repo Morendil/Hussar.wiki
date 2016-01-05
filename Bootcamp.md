@@ -6,7 +6,11 @@ A l'issue, votre pitch, s'il fait partie des 3 lauréats, est présenté aux min
 
 * Quand
 
-Fin janvier, début février?
+Soit le 29/01 soit le 5/02
+
+* Où
+
+Superpublic, rue de la Vacquerie Paris 11e, maxi 50p
 
 * Quoi
 
