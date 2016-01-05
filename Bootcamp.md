@@ -2,7 +2,12 @@ Bootcamp - Concept to Cab'
 
 Vous êtes agent public et "intrapreneur" dans l'âme - vous êtes le témoin régulier d'irritants pour les usagers ou les agents ? Vous avez une idée qui passe par le numérique pour le résoudre ? Rendez-vous au premier Bootcamp "Concept to cab" : en une journée, vous rencontrez des mentors expérimentés des Startups d'Etat, vous peaufinez votre pitch : valorisation du problème visé, public cible, partenaires, proposition de valeur unique, capacité à mettre en marché en moins de 6 mois... 
 
-A l'issue, votre pitch, s'il fait partie des 3 lauréats, est présenté aux ministres soutiens de l'événement. Ensuite, à vous de jouer...
+A l'issue, votre pitch, s'il fait partie des 3 lauréats, est présenté aux ministres soutiens de l'événement :
+- Axelle Lemaire (?)
+- Clotilde Valter (?)
+- ...
+
+Ensuite, à vous de jouer...
 
 * Quand
 
@@ -16,12 +21,7 @@ Superpublic, rue de la Vacquerie Paris 11e
 
 Une journée conviviale pour s'entraîner et se rencontrer, culminant en une compétition de pitchs : pas de développements, de maquettes ou de POCs, juste des idées.
 
-- "le pitch est la pratique fondamentale de l’entrepreneur"
-- si l’entrepreneur choisit un "bon problème", il doit pouvoir vendre la solution avant de la fabriquer ! 
-
-* Avec le soutien de qui
-
-Ministres "numériques" - Axelle Lemaire, Clotilde Valter?
+"Le pitch est la pratique fondamentale de l’entrepreneur" -- Guy Kawasaki (VP Marketing, Apple; in *L'art de se lancer*)
 
 * Pour qui
 
