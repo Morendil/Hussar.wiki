@@ -19,9 +19,9 @@ Superpublic, rue de la Vacquerie Paris 11e
 
 ## Quoi
 
-Une journée conviviale pour s'entraîner et se rencontrer, culminant en une compétition de pitchs : pas de développements, de maquettes ou de POCs, juste des idées.
+Une journée conviviale pour s'entraîner et se rencontrer, culminant en une compétition de pitchs : pas de développements, de maquettes ou de POCs, juste des idées affutées et actionnables.
 
-"Le pitch est la pratique fondamentale de l’entrepreneur" -- Guy Kawasaki (VP Marketing, Apple; in *L'art de se lancer*)
+> "Le pitch est la pratique fondamentale de l’entrepreneur" -- Guy Kawasaki (VP Marketing, Apple; in *L'art de se lancer*)
 
 ## Pour qui
 
