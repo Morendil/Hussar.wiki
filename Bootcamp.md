@@ -8,9 +8,10 @@ En une journée, vous rencontrez des mentors expérimentés des Startups d'Etat 
 - André Dorso, créateur de Le.Taxi
 - Christophe Bonraisin, créateur de La Bonne Formation
 - Hela Ghariani & Matti Schneider, créateurs de Mes-Aides.gouv.fr
+- Christian Quest, créateur de la Base Adresse Nationale
+- Laurent Bossavit, Ismaël Héry, Pierre Pezziardi, animateurs de la filière des Startups d'Etat
 
 Vous peaufinez votre pitch : valorisation du problème visé, public cible, partenaires, proposition de valeur unique, capacité à mettre en marché en moins de 6 mois... 
-
 
 A l'issue, votre pitch, s'il fait partie des 3 lauréats, est présenté aux ministres soutiens de l'événement :
 - Axelle Lemaire (?)
