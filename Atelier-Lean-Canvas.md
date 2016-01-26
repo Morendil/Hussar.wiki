@@ -14,4 +14,4 @@ Sully, sauf si c'est en mars et qu'on a bougé d'ici là :)
 
 ## Qui?
 
-Plutôt ceux qui ont l'habitude de coacher des projets: je lancerai un autre appel pour un atelier "découverte"
+Plutôt ceux qui ont l'habitude de coacher des projets: je lancerai un autre appel pour un atelier "découverte"; n'hésitez pas à faire passer à quelqu'un qui vous semble pertinent et qui ne serait pas dans l'alias incubateur
