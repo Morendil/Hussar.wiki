@@ -4,7 +4,7 @@ La démarche "Startup d'Etat" permet, lorsque la puissance publique fait le cons
 
 ## Nature des travaux
 
-Au sein d'une Startup d'Etat, le Coach organise la réflexion permettant de caractériser le problème ou l'irritant, suscite des hypothèses pertinentes quant aux moyens permettant de le traiter, conduit des expérimentations en s'appuyant le cas échéant sur des maquettes ou prototypes, et fournit pour livrable un "modèle d'affaires".
+Au sein d'une Startup d'Etat, le Coach organise la réflexion permettant de caractériser le problème ou l'irritant, suscite des hypothèses pertinentes quant aux moyens permettant de le traiter, conduit des expérimentations en lien avec les usagers et en s'appuyant le cas échéant sur des maquettes ou prototypes, et fournit pour livrable un "modèle d'affaires".
 
 L'ouvrage fourni à ce titre par le Coach constitue donc une unité fonctionnelle, dissociable en pratique de la réalisation technique de prototypes, maquettes ou ébauches de produits ayant pu servir à l'expérimentation.
 
