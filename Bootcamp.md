@@ -13,16 +13,13 @@ En une journée, vous rencontrez des mentors expérimentés des Startups d'Etat 
 
 Vous peaufinez votre pitch : valorisation du problème visé, public cible, partenaires, proposition de valeur unique, capacité à mettre en marché en moins de 6 mois... 
 
-A l'issue, votre pitch, s'il fait partie des 3 lauréats, est présenté aux ministres soutiens de l'événement :
-- Axelle Lemaire (?)
-- Clotilde Valter (?)
-- ...
+A l'issue, les pitchs les plus aboutis (pas de nombre minimum ou maximum, le seul filtre appliqué sera celui de la qualité) se verront proposer un accompagnement par les équipes Startups d'Etat du SGMAP, en vue d'une présentation auprès des autorités (ministres, cabinets) susceptibles de porter le projet.
 
 Ensuite, à vous de jouer...
 
 ## Quand
 
-Soit le 29/01 soit le 5/02
+Le 11/03
 
 ## Où
 
