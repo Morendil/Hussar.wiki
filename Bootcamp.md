@@ -41,5 +41,6 @@ Inscription gratuite, capacité d'accueil limitée à 50 participants
 ## Liste de diffusion:
 
 - incubateur (communication virale)
-- SG via Cab DINSIC
 - SG Ville de Paris (dir innovation)
+- La Gazette
+- Acteurs Publics ?
