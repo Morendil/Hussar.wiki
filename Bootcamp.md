@@ -45,5 +45,5 @@ Mail à laurent.bossavit@modernisation.gouv.fr
 
 - incubateur (communication virale)
 - SG Ville de Paris (dir innovation)
-- La Gazette
+- La Gazette ?
 - Acteurs Publics ?
