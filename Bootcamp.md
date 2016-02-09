@@ -37,6 +37,9 @@ Agents des administrations centrales ou des opérateurs... assumant leur âme d'
 
 Inscription gratuite, capacité d'accueil limitée à 50 participants
 
+## Comment s'inscrire?
+
+Mail à laurent.bossavit@modernisation.gouv.fr
 
 ## Liste de diffusion:
 
