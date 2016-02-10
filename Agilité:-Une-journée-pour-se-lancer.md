@@ -14,9 +14,13 @@ Elle n'a pas vocation à constituer une formation opérationnelle complète, mai
 
 Directeurs de projets SI de l'administration, obligatoirement avec un projet prévu ou en cours, pour lequel la démarche agile pourrait présenter un intérêt
 
-## Où et quand
+## Quand??
 
-Tour Mirabeau, le 18 février 2016
+Le 18 février 2016 de 9h30 à 17h30
+
+## Où?
+
+Superpublic, 4 rue de la Vacquerie Paris 11e
 
 ## Contenu pressenti (T)théorique et (I)interactif
 
