@@ -1,38 +1,119 @@
-## Contexte
+## Objet du marché
 
-La démarche "Startup d'Etat" permet, lorsque la puissance publique fait le constat d'un "irritant" affectant de façon récurrente une catégorie d'usagers, de cerner en 6 mois ou moins les contours d'une solution répondant réellement aux besoins de ces usagers.
+### Contexte
 
-## Nature des travaux
+La démarche "Startup d'Etat" permet, lorsque la puissance publique fait le constat d'un "irritant" affectant de façon récurrente une catégorie d'usagers, de cerner en quelques mois les contours d'une solution répondant réellement aux besoins de ces usagers, sous la forme de services numériques innovants.
 
-Au sein d'une Startup d'Etat, le Coach organise la réflexion permettant de caractériser le problème ou l'irritant, suscite des hypothèses pertinentes quant aux moyens permettant de le traiter, conduit des expérimentations en lien avec les usagers et en s'appuyant le cas échéant sur des maquettes ou prototypes, et fournit pour livrable un "modèle d'affaires".
+Cette démarche s'articule en quatre phases correspondant à quatre types de prestations distinctes:
+* investigation
+* construction
+* consolidation
+* passation
 
-L'ouvrage fourni à ce titre par le Coach constitue donc une unité fonctionnelle, dissociable en pratique de la réalisation technique de prototypes, maquettes ou ébauches de produits ayant pu servir à l'expérimentation.
+## Définition des profils attendus pour les prestations principales
 
-L'irritant constaté est le suivant: ______
+La tarification des différentes UO pourra être modulée en fonction d'une grille de compétences:
+* junior
+* confirmé
+* expert
 
-## Unités d'oeuvre
+### Coach
 
-* Atelier d'idéation
-* Open Lab
-* Atelier de coordination
-* Restitution
+Le Coach a pour mission d'organiser les travaux et la relation entre les développeurs et les parties prenantes, ainsi que de veiller à ce que la démarche "Startup d'Etat" aboutisse à l'objectif principal de réalisation d'un produit qui satisfasse réellement le besoin des usagers. Il est référent pour le passage d'une phase à la suivante.
 
-Les quantités relatives des différentes unités d'oeuvre ne pouvant être établies à l'avance, un bon de commande sera établi sur une base mensuelle.
+### Développeur
 
-## Critères d'évaluation
+Le développeur a pour mission la conception, la réalisation, le test et le cas échéant la documentation des prototypes et des versions successives du produit ou du service.
 
-Compte tenu du caractère exploratoire et de l'exigence relationnelle de la démarche "Startup d'Etat", une préférence sera accordée aux soumissionnaires susceptibles de missionner une seule et même personne sur l'ensemble des unités d'oeuvre. Les TPE ou entreprises unipersonnelles sont admises.
+### Ergonome/designer
 
-Grille d'évaluation:
-* expérience préalable
-* connaissance des outils (Lean Canvas, Service Design, ...)
-* connaissance de la démarche entrepreneuriale
-* critère économique
+L'ergonome ou le designer a pour mission de contribuer, ponctuellement ou de façon suivie, à l'adaptation du produit ou du service aux contraintes spécifiques d'usage liées aux catégories d'usagers ciblés ou au contexte d'utilisation du produit ou du service.
 
-## Documents requis
+## Définition des prestations et des livrables attendus
 
-Pour chaque intervenant proposé, le soumissionnaire fournira une lettre de motivation de la main de l'intervenant, permettant de juger de l'adéquation de son parcours et de ses compétences à la démarche exploratoire que constitue une Startup d'Etat. Les profils d'intervenants devront être nominatifs, tous les éléments publiquement consultables concernant le parcours des intervenants pouvant être exploités pour l'évaluation.
+### Phase d'investigation
 
-En cas de substitution au cours de l'exécution du marché, tout nouvel intervenant fera l'objet d'une évaluation selon la même procédure et un profil "équivalent" ne pourra être substitué qu'à compétences équivalentes ou supérieures.
+Cette phase est déclenchée lorsqu'un besoin est pressenti, c'est à dire des frictions rencontrées par les usagers. L'objet consiste en l'exploration des volumes, des métriques pertinentes, des contraintes techniques, sociales et politiques et enfin identification de(s) porteur(s) et du financement.
 
-Aucune autre pièce n'est nécessaire en dehors des documents légaux, qui peuvent être fournis dans le cadre de la procédure MPS.
+* UO "Atelier d'idéation"
+  * Profil: coach
+  * Durée: 1 journée
+  * Livrables: Lean Canvas ou Fiche Produit
+
+* UO "Prototypage"
+  * Profil: développeur
+  * Durée: 2 journées
+  * Livrables: codes sources ou maquette ou protype papier
+
+* UO "Maquettage"
+  * Profil: ergonome/designer
+  * Durée: 2 journées
+  * Livrables: maquette ou protype papier
+
+* UO "Test ou entretien utilisateur"
+  * Profil: coach ou animateur
+  * Durée: 1 journée, peut entraîner des déplacements
+  * Livrables: enregistrements de sessions, verbatims ou synthèses de tests ou d'entretiens
+
+### Phase de construction
+
+La phase de construction démarre lorsque le besoin est avéré et le financement validé. Une équipe est constituée pour construire une solution qui s'améliore de manière itérative et incrémentale. Elle réunit des parties prenantes volontaires pour expérimenter la solution en conditions réelles.
+
+Les UO relatives à la phase de construction peuvent être commandées également au cours de la phase de construction, un chevauchement pouvant exister entre ces deux phases; l'UO "Tests ou entretiens utilisateurs" reste également pertinente durant cette phase.
+
+L'unité calendaire au cours de cette phase est une "itération", typiquement d'une durée de deux semaines. Ainsi, une itération de développement exige typiquement l'implication à temps plein d'un ou plusieurs profils développeur et à mi-temps d'un profil de coach.
+
+* UO "Open Lab"
+  * Profil: coach+développeur
+  * Durée: 1 journée
+  * Livrables: relevé de décisions
+
+* UO "Facilitation"
+  * Profil: coach
+  * Durée: 5 journées
+  * Livrables: relevés d'évolution des priorités de réalisation
+
+* UO "Itération de construction"
+  * Profil: développeur
+  * Durée: 10 journées
+  * Livrables: codes sources, relevé des fonctionnalités réalisées
+
+* UO "Test qualitatif"
+  * Profil: développeur/testeur
+  * Durée: 5 journées
+  * Livrables: rapports de test
+
+* UO "Métriques"
+  * Profil: développeur
+  * Durée: 1 journée
+  * Livrables: relevé quantitatif de toute métrique pertinente
+
+### Phase de consolidation
+
+La solution est désormais utilisée par les parties prenantes pilotes. L'équipe élargit son public cible et itère en vue de satisfaire des usagers au-delà de ce premier cercle d'expérimentateurs.
+
+Les UO relatives à la phase de construction peuvent être commandées également au cours de la phase de construction, un chevauchement pouvant exister entre ces deux phases.
+
+* UO "Documentation technique"
+  * Profil: développeur
+  * Durée: 2 journées
+  * Livrables: dossiers d'architectures, autres documentations techniques
+
+* UO "Documentation fonctionnelle"
+  * Profil: développeur
+  * Durée: 2 journées
+  * Livrables: aides à l'utilisation, documentations utilisateur
+
+### Phase de passation
+
+La solution est viable et un repreneur institutionnel a été identifié. Ce repreneur est formé au sein de l'incubateur à la maintenance et à l'amélioration continue du service.
+
+Toutes les UO relatives aux phases de construction et de consolidation peuvent être commandées durant la phase de passation.
+
+## Modalités de présentation et de remise des offres
+
+Le soumissionnaire fera état, sur 2 pages maximum, des compétences et expériences avancées à l'appui de sa candidature.
+
+Pour chaque intervenant proposé, le soumissionnaire fournira une lettre de motivation de la main de l'intervenant (1 page maximum), permettant de juger de l'adéquation de son parcours et de ses compétences à la démarche exploratoire que constitue une Startup d'Etat. Les profils d'intervenants devront être nominatifs, tous les éléments publiquement consultables concernant le parcours des intervenants pouvant être exploités pour l'évaluation.
+
+(En cas de substitution au cours de l'exécution du marché, tout nouvel intervenant fera l'objet d'une évaluation selon la même procédure et un profil "équivalent" ne pourra être substitué qu'à compétences équivalentes ou supérieures.)
