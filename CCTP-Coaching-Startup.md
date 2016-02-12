@@ -88,6 +88,13 @@ L'unité calendaire au cours de cette phase est une "itération", typiquement d'
   * Durée: 1 journée
   * Livrables: relevé quantitatif de toute métrique pertinente
 
+L'UO suivante est destinée à sécuriser le déploiement sur des serveurs de type "cloud" pendant la durée de la phase de construction, de sorte que la prestation globale visée par ce marché ne dépende d'aucun autre support d'achat. Il convient de noter qu'un tel dispositif d'hébergement ne saurait convenir à une montée à l'échelle d'un produit ou d'un service numérique.
+
+* UO "Prestation d'hébergement"
+  * Profil: développeur / devops
+  * Quantité: 5 journées d'intervention technique + frais d'hébergements techniques pour 3 mois
+  * Livrables: procédure de déploiement ou d'hébergement
+
 ### Phase de consolidation
 
 La solution est désormais utilisée par les parties prenantes pilotes. L'équipe élargit son public cible et itère en vue de satisfaire des usagers au-delà de ce premier cercle d'expérimentateurs.
@@ -109,6 +116,11 @@ Les UO relatives à la phase de construction peuvent être commandées égalemen
 La solution est viable et un repreneur institutionnel a été identifié. Ce repreneur est formé au sein de l'incubateur à la maintenance et à l'amélioration continue du service.
 
 Toutes les UO relatives aux phases de construction et de consolidation peuvent être commandées durant la phase de passation.
+
+* UO "Transfert de compétence / réversibilité"
+  * Profil: développeur
+  * Durée: 10 journées
+  * Livrables: compte-rendu de transfert (à réaliser par le destinataire)
 
 ## Modalités de présentation et de remise des offres
 
