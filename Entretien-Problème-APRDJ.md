@@ -29,7 +29,7 @@ Parle-moi de ce que ça t'évoque, comment tu as vécu ou traité ces problèmes
 
 ## Permission de revenir
 
-Peut-on te recontacter avec des pistes de solution?
+Peut-on te recontacter avec des pistes de solution? Peux-tu nous recommander d'autres personnes à qui on devrait parler?
 
 ## Documenter les résultats
 
