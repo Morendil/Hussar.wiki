@@ -1,21 +1,21 @@
 Canevas d'entretien
 
-* Bienvenue
+## Bienvenue
 
 Merci de nous accorder du temps, nous sommes en train de concevoir un nouveau service numérique destinée aux jeunes dans leur accès à l'autonomie, qu'elle soit subie ou choisie.
 
-* Tester le segment
+## Tester le segment
 
 Avant de parler des problèmes qu'on essaie de résoudre, je voudrais en savoir un peu plus sur toi et ta situation:
 - âge?
 - situation?
 - projets?
 
-* Le contexte
+## Le contexte
 
 On a imaginé le cas suivant: Benjamin, 20 ans, etc.
 
-* Les problèmes identifiés
+## Les problèmes identifiés
 
 - trouver les démarches adaptées à mon cas
 - c'est long de faire toutes les démarches
@@ -23,12 +23,13 @@ On a imaginé le cas suivant: Benjamin, 20 ans, etc.
 
 Ordre de priorité?
 
-* Partie ouverte
+## Partie ouverte
 
 Parle-moi de ce que ça t'évoque, comment tu as vécu ou traité ces problèmes.
 
-* Permission de revenir
+## Permission de revenir
 
 Peut-on te recontacter avec des pistes de solution?
 
-* Documenter les résultats
+## Documenter les résultats
+
