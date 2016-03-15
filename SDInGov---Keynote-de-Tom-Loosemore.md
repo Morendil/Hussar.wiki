@@ -54,4 +54,26 @@ La prestation de soutien aux aidants. Avant on pouvait poser jusqu'à 400 questi
 
 Pension Wise, le guide sur les retraites. Encore d'autres exemples (à ce moment Tom les enchaîne tellement vite que j'ai pu en louper un ou deux). Le "Lasting Power of attorney" (procuration pour la protection des parents agés) - Tom nous montre une vidéo, avec une vieille dame tellement reconnaissante aux équipes du service que pas un oeil ne reste sec dans la salle.
 
-Tom finit par un rappel des [principes]() du Service Design Manual. Un point important: la simplicité du langage. C'est du "culture hacking" - on évite de jargonner, on parle vrai, et ça change aussi la façon dont on agit, dont on pratique le métier de l'administration.
+Tom finit par un rappel des [principes](https://www.gov.uk/design-principles) du Service Design Manual. Un point important: la simplicité du langage. C'est du "culture hacking" - on évite de jargonner, on parle vrai, et ça change aussi la façon dont on agit, dont on pratique le métier de l'administration.
+
+## Partie 3 - la "big ugly reflection" (remise en question personnelle?)
+
+Il y a quelque temps Tom s'est posé la question "Avons-nous fait assez?"
+
+Réponse "We were not nearly bold enough" - on est à des kilomètres d'être allé assez loin. On est toujours en train de numériser des processus basés sur le papier.
+
+Par exemple on a analysé le scénario "Je créée mon entreprise" - on a toujours 10 sites différents à parcourir, même si ce sont 10 de nos "Start Page" (les services sur gov.uk, il y en a maintenant 300, Tom nous montre une photo de la carto de *tous* les services sur un mur).
+
+C'est une question d'état d'esprit, de culture: celle de l'administration c'est de demander un max d'informations, de générer un max de papier. Le papier exige d'être stocké dans des silos, là on peut le protéger. La culture numérique c'est différent, c'est l'information qui circule tout le temps. Un des problèmes que ça pose c'est que c'est dur dans le monde numérique de garantir la sécurité de l'info.
+
+Bref, on avait des piles de papier, on a fait des piles de sites Web. C'était nécessaire, ce n'est pas suffisant.
+
+Regardons par exemple ce que fait l'Estonie (n.b. une autre conférence le lendemain est animée par un représentant de la DSI de l'Estonie) et retenez cette prédiction: le premier gouvernement à créer des institutions "digital native" va gagner. (Tom ne précise pas ce qu'il entend par gagner - on suppose "sur le plan économique").
+
+Tom nous montre une photo du premier bâtiment des égouts de Londres, une architecture splendide. "De nouvelles infrastructures publiques exigent de nouvelles institutions."
+
+Tom insiste sur le rôle important des bases de données de références ("Registers"), par exemple la base des entreprises...
+
+Tom nous parle d'un exercice de "reconception de toutes les institutions en partant d'une feuille blanche"... et ça fait carrément rêver. Une vidéo: "The digital state, a demo" (pas dispo publiquement encore, apparemment)
+
+Fin de cette keynote d'ouverture, avec une énorme dose d'inspiration.
