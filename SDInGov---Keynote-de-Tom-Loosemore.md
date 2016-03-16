@@ -60,7 +60,7 @@ Tom finit par un rappel des [principes](https://www.gov.uk/design-principles) du
 
 Il y a quelque temps Tom s'est posé la question "Avons-nous fait assez?"
 
-Réponse "We were not nearly bold enough" - on est à des kilomètres d'être allé assez loin. On est toujours en train de numériser des processus basés sur le papier.
+Réponse "We were not nearly bold enough" - on est à des kilomètres d'être allé assez loin. On est toujours en train de numériser des processus basés sur le papier. C'est comme "mettre du rouge à lèvre aux cochons"...
 
 Par exemple on a analysé le scénario "Je créée mon entreprise" - on a toujours 10 sites différents à parcourir, même si ce sont 10 de nos "Start Page" (les services sur gov.uk, il y en a maintenant 300, Tom nous montre une photo de la carto de *tous* les services sur un mur).
 
