@@ -9,6 +9,7 @@ En une journée, vous rencontrez des mentors expérimentés des Startups d'Etat 
 - Christophe Bonraisin, créateur de La Bonne Formation
 - Hela Ghariani & Matti Schneider, créateurs de Mes-Aides.gouv.fr
 - Christian Quest, créateur de la Base Adresse Nationale
+- Pierre De-Maulmont, animateur de la communauté OpenAcademie
 - Laurent Bossavit, Ismaël Héry, Pierre Pezziardi, animateurs de la filière des Startups d'Etat
 
 Vous peaufinez votre pitch : valorisation du problème visé, public cible, partenaires, proposition de valeur unique, capacité à mettre en marché en moins de 6 mois... 
@@ -39,7 +40,7 @@ Inscription gratuite, capacité d'accueil limitée à 50 participants
 
 ## Comment s'inscrire?
 
-Mail à laurent.bossavit@modernisation.gouv.fr
+Mail à laurent.bossavit@beta.gouv.fr
 
 ## Liste de diffusion:
 
