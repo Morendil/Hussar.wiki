@@ -2,7 +2,7 @@
 
 Vous êtes agent public et "intrapreneur" dans l'âme - vous êtes le témoin régulier d'irritants pour les usagers ou les agents ? Vous avez une idée qui passe par le numérique pour les résoudre ? Rendez-vous au premier Bootcamp "Concept to cab".
 
-En une journée, vous rencontrez des mentors expérimentés des Startups d'Etat :
+En une journée, vous rencontrez des mentors expérimentés des [Startups d'Etat](http://beta.gouv.fr) :
 - Philippe Vrignaud, créateur de Marchés Publics Simplifiés (MPS)
 - Eric Barthélémy, créateur de La Bonne Boîte
 - André Dorso, créateur de Le.Taxi
