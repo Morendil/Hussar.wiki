@@ -20,7 +20,7 @@ Ensuite, à vous de jouer...
 
 ## Quand
 
-Le 11/03
+Le 2 mai 2016
 
 ## Où
 
@@ -41,10 +41,3 @@ Inscription gratuite, capacité d'accueil limitée à 50 participants
 ## Comment s'inscrire?
 
 Mail à laurent.bossavit@beta.gouv.fr
-
-## Liste de diffusion:
-
-- incubateur (communication virale)
-- SG Ville de Paris (dir innovation)
-- La Gazette ?
-- Acteurs Publics ?
