@@ -34,7 +34,7 @@ Une journée conviviale pour s'entraîner et se rencontrer, culminant en une com
 
 ## Pour qui
 
-Agents des administrations centrales ou des opérateurs... assumant leur âme d'intrapreneur!
+Agents des administrations ou des opérateurs publics ... assumant leur âme d'intrapreneur!
 
 Inscription gratuite, capacité d'accueil limitée à 50 participants
 
