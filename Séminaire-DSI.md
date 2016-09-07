@@ -1,18 +1,22 @@
 ## Le pitch
 
-???
+Ce que nous avons connu son le nom d'informatique est devenu la "révolution numérique". Que se passe-t-il ? Avons-nous pris la mesure des changements induits par l'émergence des grands du web et les stratégies qu'ils déploient ? Cette journée de découverte se propose d'explorer sans tabou ce qu'attendent nos usagers d'une DSI au XXIe siècle.
 
 ## Organisation
 
-Durée 1j ou 1/2?
+Durée 1j
 
-Dream team - Coline/Marine (on a démarré des échanges sur l'atelier remaquettage) - Thierry M intéressé par la carto "croute" - archi ??
+Equipe:
+- Coline/Marine (on a démarré des échanges sur l'atelier remaquettage)
+- Thierry M intéressé par la carto "croute" - archi ??
+- un API guy
+- Pierre Pezziardi (Bootcamp)
 
 ## Le programme...
 
 ### Plénières d'intro
 
-* Keynotes (j'aime bien la préz d'Antoine Contal sur, en gros "ce que c'est le numérique, et il n'y a pas que les GAFA qui peuvent le faire")
+* Keynote de Henri Verdier ou Pierre Pezziardi : agilité et état plate-forme, réalisations, perspectives.
 * Activité "icebreaker" pour constituer des équipes (par ex "passeport innovation", trouver 4 personnes en diversifiant des profils)
 
 ### Ateliers en parallèle: thématique "cartographies pour l'innovation, du macro au micro"
