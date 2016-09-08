@@ -6,12 +6,6 @@ Ce que nous avons connu son le nom d'informatique est devenu la "révolution num
 
 Durée 1j
 
-Equipe:
-- Coline/Marine (on a démarré des échanges sur l'atelier remaquettage)
-- Thierry M intéressé par la carto "croute" - archi ??
-- un API guy
-- Pierre Pezziardi (Bootcamp)
-
 ## Le programme...
 
 ### Plénières d'intro
