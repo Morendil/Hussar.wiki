@@ -20,10 +20,17 @@ Equipe:
 * Activité "icebreaker" pour constituer des équipes (par ex "passeport innovation", trouver 4 personnes en diversifiant des profils)
 
 ### Ateliers en parallèle: thématique "cartographies pour l'innovation, du macro au micro"
-- Urba: "Chacun sa croute", aka "nouvelle carte d'état-major" https://pezziardi.net/2010/01/12/chapitre-2-une-nouvelle-carte-detat-major/
-- Archi technique: value stream map (ou tester "wardley map"? http://blog.gardeviance.org/2015/02/an-introduction-to-wardley-value-chain.html) sur un processus métier
-- PO: Lean Canvas ou Customer Journey Mapping
-- Devs+design/ux: analyse de tâches / usability testing -> propositions de remaquettage sur site existant
+
+Chaque atelier est ouvert à tous mais nous avons ciblé certaines spécialisations au sein de la DSI: n'hésitez pas à vous mélanger, à sortir de votre zone de confort, ou à choisir selon vos affinités.
+
+- **Une nouvelle carte d’état major**
+ - Point de départ de l'innovation dans la DSI: se repérer dans l'existant, savoir non seulement où se produit la valeur métier, mais également où cela se fait de façon plus fluide ou plus laborieuse. Nous travaillons ensemble sur une représentation simplifiée du SI existant, pour clarifier les discussions sur les décisions d'investissement... Atelier pour sensibilités "urbaniste SI". Cf https://pezziardi.net/2010/01/12/chapitre-2-une-nouvelle-carte-detat-major/
+- **Plus d'innovation, moins de code**
+ - Fabriquer des services numériques plus simple, plus simplement: c'est la promesse des API, permettant la communication entre systèmes qui n'ont pas été conçus spécifiquement pour fonctionner ensemble. Elles permettent, à l'image des premières API mises en avant sur api.gouv.fr, de produire de la valeur d'usage principalement par la combinaison (pensez aux "mashup") sans investissements massifs. Dessinez vos processus métier "à travers des lunettes API" pour identifier ces opportunités... Atelier pour sensibilités "architecte technique".
+- **Bootcamp, perfectionnez votre pitch**
+ - Pour Guy Kawasaki (évangéliste Apple), "Le pitch est la pratique fondamentale de l’entrepreneur". Vous partez d'une idée ciblant un irritant pour vos usagers dans leurs échange avec l'administration. Les outils proposés (Lean Canvas, Customer Journey Map) remontent à la surface les hypothèses critiques. Vous itérez pour peaufiner votre pitch : valorisation du problème visé, public cible, partenaires, proposition de valeur unique, capacité à mettre en marché en moins de 6 mois… Atelier pour sensibilités "responsable produit / marketing"
+- **Remaquettage impertinent**
+ - La conception et l'attention à l'expérience utilisateur devraient être une préoccupation tout au long de la vie des produits numériques, mais il est également vrai qu'on n'apprend souvent que de ses erreurs. Sans prise de tête et en toute bienveillance, la démarche du "test d'utilisabilité" déployée sur un de vos sites existants permet de repérer des erreurs de conception qui crééent du découragement ou de la confusion chez vos usagers. Nous vous proposons ensuite un "design studio" pour mettre rapidement en commun les idées d'amélioration de chacun. Atelier pour sensibilités "développement front-end / design"... prévoir d'inviter une personne pour tenir le rôle de l'usager naïf (et pourquoi pas vos vrais utilisateurs finaux?)
 
 ### Plénières de cloture
-- les groupes débriefent leurs ateliers en "pitchant" une idée / un point de départ
+- les groupes débriefent leurs ateliers en "pitchant" une idée / un point de départ pour une solution numérique
