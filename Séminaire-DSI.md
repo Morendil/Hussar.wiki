@@ -10,7 +10,7 @@ Durée 1 journée
 
 ### Plénières d'intro
 
-* Keynote de Henri Verdier ou Pierre Pezziardi : agilité et état plate-forme, réalisations, perspectives.
+* **Agilité et état plate-forme**, réalisations & perspectives : keynote de Henri Verdier (Directeur Interministériel du Numérique et des Systèmes de Communication) ou Pierre Pezziardi (animateur de la filière des startups d'état au SGMAP).
 * Activité "icebreaker" pour constituer des équipes (par ex "passeport innovation", trouver 4 personnes en diversifiant des profils)
 
 ### Ateliers en parallèle
