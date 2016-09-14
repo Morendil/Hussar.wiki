@@ -1,6 +1,6 @@
 ## Le pitch
 
-Ce que nous avons connu son le nom d'informatique est devenu la "révolution numérique". Que se passe-t-il ? Avons-nous pris la mesure des changements induits par l'émergence des grands du web et les stratégies particulières qu'ils déploient pour satisfaire et engager leurs usagers ? Cette journée de découverte se propose d'explorer sans tabou ce qui attend la DSI au XXIe siècle.
+Ce que nous avons connu sous le nom d'informatique est devenu la "révolution numérique". Que se passe-t-il ? Avons-nous pris la mesure des changements induits par l'émergence des grands du web et les stratégies particulières qu'ils déploient pour satisfaire et engager leurs usagers ? Cette journée de découverte se propose d'explorer sans tabou ce qui attend la DSI au XXIe siècle.
 
 ## Organisation
 
