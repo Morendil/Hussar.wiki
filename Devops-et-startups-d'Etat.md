@@ -63,6 +63,6 @@ Le développement itératif suppose de minimiser le délai qui s'écoule entre l
 
 Les produits de l'Incubateur ont vocation à être repris par des administrations cibles; par ailleurs, ils doivent alors satisfaire à des contraintes de sécurité, de disponibilité, et de résilience en cas de panne ou d'attaque extérieure.
 
-Certaines pratiques de développement peu coûteuses à déployer pendant les phases de construction des produits vont favoriser ces propriétés.
+Certaines pratiques de développement peu coûteuses à déployer pendant les phases de construction des produits vont favoriser ces propriétés: c'est en particulier le cas des pratiques évoquées plus haut qui ont également pour effet de faciliter la contribution et la livraison continue de valeur d'usage. Celles qui suivent visent spécifiquement la reprise ou la réplication.
 
 ### Tests de reprise
