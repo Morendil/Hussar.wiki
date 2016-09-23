@@ -12,8 +12,8 @@ Idéalement, il est possible pour un contributeur n'appartenant pas à l'Incubat
 
 Les tests automatisés favorisent la contribution en permettant de vérifier que les modifications apportées n'ont pas introduit une régression. Idéalement, ces tests existent au niveau technique mais également au niveau fonctionnel.
 
-Exemples:
-- [Mes Aides](https://mes-aides.gouv.fr/tests/)
+> #### Exemples:
+> - [Mes Aides](https://mes-aides.gouv.fr/tests/)
 
 ### Documentation et outillage d'installation
 
@@ -47,6 +47,9 @@ docker-compose up
 ### Review apps
 
 Pour certains de nos sites compatibles avec Heroku (voir ci-dessous), il n'est même pas nécessaire d'installer localement le code source pour être en mesure de constater de visu l'effet d'une modification: il suffit de créer une Pull Request dans Github et une instance du site intégrant cette modification est créée automatiquement
+
+> #### Exemples:
+> - https://beta.gouv.fr/ (voir [le guide de contribution](https://github.com/sgmap/beta.gouv.fr/blob/gh-pages/CONTRIBUTING.md#prévisualisation-staging))
 
 ## Faciliter le déploiement continu
 
