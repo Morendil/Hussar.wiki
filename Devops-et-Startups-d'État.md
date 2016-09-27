@@ -16,6 +16,7 @@ Les tests automatisés favorisent la contribution en permettant de vérifier que
 
 > #### Exemples:
 > - [Mes Aides](https://mes-aides.gouv.fr/tests/)
+> - [Embauche](https://github.com/sgmap/cout-embauche/tree/gh-pages/test)
 
 ### Documentation et outillage d'installation
 
