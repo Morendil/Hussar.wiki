@@ -1,14 +1,14 @@
 L'Incubateur de Services Numériques a pour vocation la création de Startups d'État, des équipes restreintes capables d'identifier en un temps court (6 mois environ) une solution à un « irritant » caractérisant la relation entre l'administration et certains de ses usagers, rendue possible par les outils, les pratiques et la culture de l'Internet : une solution « numérique ».
 
-Nous poursuivons secondairement les objectifs suivants, qui induisent certaines « bonnes pratiques » de développement :
+Nous poursuivons secondairement les objectifs suivants, qui induisent certaines « bonnes pratiques » de développement.
 
 ## Faciliter la contribution
 
-Le code source des produits développés par l'Incubateur est en général ouvert : librement accessible sur GitHub (ou une plateforme équivalente) et publié sous une licence libre.
+Le code source des produits développés par l'Incubateur est en général libre. Librement accessible sur GitHub (ou une plateforme équivalente) et publié sous une licence libre.
 
 L'Incubateur laisse aux équipes techniques le libre choix des technologies employées, avec une préférence pour les souches libres qui ne constitue pas une obligation.
 
-Idéalement, il est possible pour un contributeur n'appartenant pas à l'Incubateur d'obtenir le code source d'un de ces produits, de réaliser une modification, et de la reverser au produit. Sur GitHub, le mécanisme des reversements est celui des Pull Requests.
+Il devrait possible pour un contributeur n'appartenant pas à l'Incubateur d'obtenir le code source d'un de ces produits, de réaliser une modification, et de la reverser au produit. Sur GitHub par exemple, le mécanisme des reversements est celui des Pull Requests.
 
 ### Tests automatisés
 
